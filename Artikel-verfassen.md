@@ -4,4 +4,4 @@ Zunächst ist ein Titel anzugeben, gefolgt vom Text aus dem der Artikel besteht.
 
 Hat der Nutzer seinen Artikel abgeschlossen, so kann er ihn mit einem Klick auf den Pfeil in der oberen rechten Bildschirmecke abschicken. War das abschicken erfolgreich so wird das Formular geleert und ein neuer Artikel kann verfasst werden. Wurde allerdings ein Pflichtfeld nicht ausgefüllt, so wird dieses rot markiert und eine Fehlermeldung fordert den Nutzer auf die fehlenden Angaben zu tätigen.
 
-Neben diesen Funktionen gibt es noch zwei weitere, die allerdings nicht fertig implementiert wurden. Wie auf diese zugegriffen werden kann wird auf der Wiki Seite __ erklärt.
+Neben diesen Funktionen gibt es noch zwei weitere, die allerdings nicht fertig implementiert wurden. Wie auf diese zugegriffen werden kann wird auf der Wiki Seite [Versteckte-Features](https://github.com/NicoPop91/GrafNews/wiki/Versteckte-Features) erklärt.
