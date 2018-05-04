@@ -18,6 +18,9 @@ Nun sollte die Datenbank und der GraphQL Server starten.
 Der GraphQL Server ist nun unter der folgender Adresse erreichbar:
 > localhost:4000/graphql
 
+![GraphiQL Playground](https://kujxqq.by.files.1drv.com/y4mpIb83UeuTC2iibqUr3IKGg8Fobgo_3uOK8KhzRbNot4RH_1-OyIpCUjc0YJ5HX94HnWEeFfCQxEiTITjdzSByyczjqDuwgRVrJbKB3AvdFogOxDMYq48Z1U9f39gUXrhzMkP2Pt45FE48orzJ_BlJTli6-ZhmymlefgV4TGb30JQ2VV4CjORDkFXVOe988fjvSmABQUSVNjPdHxKhBjVTg?width=3200&height=1700&cropmode=none)
+Ein `GET` an diese Adresse öffnet dieses Entwicklertool zum Testen des GraphQL Schemas.
+
 Die Datenbank ist über ein Tool (MongoClient bzw. NoSqlClient) erreichbar.
 Die grafische Oberfläche, bereitgestellt durch den NoSqlClient, ist unter der Url
 > localhost:3000
