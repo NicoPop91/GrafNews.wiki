@@ -21,12 +21,15 @@ Die grafische Oberfläche, bereitgestellt durch den NoSqlClient, ist unter der U
 > localhost:3000
 
 zu finden.
+
 ![NoSqlClient Startseite](https://9p6dua.by.files.1drv.com/y4mkXKkiQllhXK89CHP6unI5k0iKE_6WqtpYcOTQvrAFxtQpeWzlrxEhGLL85M9DnUKoWZnaoP3vPUwndav9Gf2B6jOqjzSwyn0VYnbEGZhD0THRMYwiCWHPPZzA6cchbePFmY2nrwrI4C96imc0OSgkrRYHjZaVYPDbsBDwzeinZqNiKau3_xkp6yd70DTTxMVndrCG5tQ5gTbkkG3lX9woQ?width=3200&height=1700&cropmode=none)
 
 Angekommen auf der grafischen Oberfläche kann man die Url der Datenbank
 > mongodb://db:27017/MyDatabase
 
 eingeben und den Datenbestand an Artikeln verwalten.
+
+![NoSql Client Add Connection Screen](https://kujsqq.by.files.1drv.com/y4mWzLhZXib0N2GLWqGviN3h2X0TTUmG975f4oiojEr7eK48lDKIM5maEvbbnaesLWuunB_PuX8O0hbIQEGWIka6pvcMlczKEcvq-li_wtfWoLt2i3i5Wdy30y9GLIrJrU5svt8BSVCjDuVD8zrW5cnbs4IAFdB0RiyDEgE0u-DLpjpvfiYRIIIJRUakFfC5I1IbsN52vU7UYEL88ZECF6XGA?width=3200&height=1538&cropmode=none)
 
 ## Beenden der Anwendung
 Durch das Drücken von `Strg+C` im geöffneten Konsolenfenster wird Datenbank gestoppt und der GraphQL Server beendet.
