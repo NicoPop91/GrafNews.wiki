@@ -21,6 +21,7 @@ Die grafische Oberfläche, bereitgestellt durch den NoSqlClient, ist unter der U
 > localhost:3000
 
 zu finden.
+![NoSqlClient Startseite](https://1drv.ms/u/s!AkGTV5T1zgG0huVloHSmDCNbqyETEg)
 
 Angekommen auf der grafischen Oberfläche kann man die Url der Datenbank
 > mongodb://db:27017/MyDatabase
