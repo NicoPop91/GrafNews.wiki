@@ -33,6 +33,7 @@ Der Datenbestand der Datenbank bleibt erhalten, d.h. bisherige Artikel sind beim
 
 ## Deinstallieren der Anwendung
 Mit dem folgenden Befehl lässt sich die Anwendung wieder rückstandslos entfernen.
+
 `docker-compose down`
 
 ## Sonstiges
