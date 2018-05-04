@@ -19,10 +19,12 @@ Der GraphQL Server ist nun unter der folgender Adresse erreichbar:
 Die Datenbank ist über ein Tool (MongoClient bzw. NoSqlClient) erreichbar.
 Die grafische Oberfläche, bereitgestellt durch den NoSqlClient, ist unter der Url
 > localhost:3000
+
 zu finden.
 
 Angekommen auf der grafischen Oberfläche kann man die Url der Datenbank
 > mongodb://db:27017/MyDatabase
+
 eingeben und den Datenbestand an Artikeln verwalten.
 
 ## Beenden der Anwendung
