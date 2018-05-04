@@ -31,6 +31,9 @@ eingeben und den Datenbestand an Artikeln verwalten.
 
 ![NoSql Client Add Connection Screen](https://kujsqq.by.files.1drv.com/y4mWzLhZXib0N2GLWqGviN3h2X0TTUmG975f4oiojEr7eK48lDKIM5maEvbbnaesLWuunB_PuX8O0hbIQEGWIka6pvcMlczKEcvq-li_wtfWoLt2i3i5Wdy30y9GLIrJrU5svt8BSVCjDuVD8zrW5cnbs4IAFdB0RiyDEgE0u-DLpjpvfiYRIIIJRUakFfC5I1IbsN52vU7UYEL88ZECF6XGA?width=3200&height=1538&cropmode=none)
 
+![Startseite, wenn man mit der Datenbank verbunden ist](https://lrpwia.by.files.1drv.com/y4mbL86uXM-GSlCKWs69zrySuBbmiN7vGSgT594qPxOLXuhtGcAyDBljFezsDaxvwFnj-7bmYK6m5rlOuCPY0QbSEcLp8v8cXq4qrJIi5zSHofOiovmPVIb3fQCv5L5ORbPK-JeDE2TX0lV1aF3IH5S5AQgbOhpDkOXVrqrphjZJAYHqLS-8Ppsi-RHLn0QDg-5tNmH5kF6zbF2-OlVbesbqA?width=3200&height=1538&cropmode=none)
+Startseite der grafischen Oberfläche, wenn man mit der Datenbank verbunden ist.
+
 ## Beenden der Anwendung
 Durch das Drücken von `Strg+C` im geöffneten Konsolenfenster wird Datenbank gestoppt und der GraphQL Server beendet.
 Der Datenbestand der Datenbank bleibt erhalten, d.h. bisherige Artikel sind beim nächsten Start in der Datenbank wieder verfügbar. 
