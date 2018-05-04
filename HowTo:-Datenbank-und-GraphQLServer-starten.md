@@ -25,8 +25,14 @@ Angekommen auf der grafischen Oberfläche kann man die Url der Datenbank
 > mongodb://db:27017/MyDatabase
 eingeben und den Datenbestand an Artikeln verwalten.
 
+## Beenden der Anwendung
+Durch das Drücken von `Strg+C` im geöffneten Konsolenfenster wird Datenbank gestoppt und der GraphQL Server beendet
+Der Datenbestand der Datenbank bleibt erhalten, d.h. bisherige Artikel sind beim nächsten Start in der Datenbank wieder verfügbar. 
+
+## Deinstallieren der Anwendung
+Mit dem folgenden Befehl lässt sich die Anwendung wieder rückstandslos entfernen.
+`docker-compose down`
 
 ## Sonstiges
 Neue Artikel werden aktuell im Abstand von 13 Minuten geladen.
-
 
