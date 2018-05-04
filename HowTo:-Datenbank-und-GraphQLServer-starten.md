@@ -12,7 +12,7 @@ Führen sie danach folgenden Befehl aus, um die Datenbank und den GraphQL Server
 
 `docker-compose up`
 
-![](<iframe src="https://onedrive.live.com/embed?cid=B401CEF594579341&resid=B401CEF594579341%21111339&authkey=ABpFBjvMdICbyVM" width="98" height="120" frameborder="0" scrolling="no"></iframe>)
+![](https://onedrive.live.com/embed?cid=B401CEF594579341&resid=B401CEF594579341%21111339&authkey=ABpFBjvMdICbyVM)
 
 Nun sollte die Datenbank und der GraphQL Server starten.
 Der GraphQL Server ist nun unter der folgender Adresse erreichbar:
