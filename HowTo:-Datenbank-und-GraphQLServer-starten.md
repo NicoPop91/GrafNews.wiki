@@ -33,7 +33,10 @@ eingeben und den Datenbestand an Artikeln verwalten.
 Bildschirm zur Eingabe der Datenbankurl
 
 ![Startseite, wenn man mit der Datenbank verbunden ist](https://lrpwia.by.files.1drv.com/y4mbL86uXM-GSlCKWs69zrySuBbmiN7vGSgT594qPxOLXuhtGcAyDBljFezsDaxvwFnj-7bmYK6m5rlOuCPY0QbSEcLp8v8cXq4qrJIi5zSHofOiovmPVIb3fQCv5L5ORbPK-JeDE2TX0lV1aF3IH5S5AQgbOhpDkOXVrqrphjZJAYHqLS-8Ppsi-RHLn0QDg-5tNmH5kF6zbF2-OlVbesbqA?width=3200&height=1538&cropmode=none)
-Startseite der grafischen Oberfläche, wenn man mit der Datenbank verbunden ist.
+Startseite der grafischen Oberfläche, wenn eine Verbindung zur Datenbank etabliert ist.
+
+![Grafische Oberfläche zum Absenden von Datenbankanfragen](https://zxhnca.by.files.1drv.com/y4m63Hq5Kbj0BkynivTXFWMK43auXG1nRu7iPbex6RkfPE8Ec8-aiK8vMC_axZX2z51lWV9-m0wA3QaLDDSc9XTnokE6JG3ZJhbq2x8ZpPWefazLNSf15OQxpWaNnRU79nmH5f0xlzg6x2Y8okglijU1JirfVLgGz3PU4yNv4TBc27AS6sbc8s3aLSw4Rdn2TUJK5yso2NA8fwJwsVupNIZDg?width=3200&height=1538&cropmode=none)
+Grafische Oberfläche zum Absenden von Datenbankanfragen
 
 ## Beenden der Anwendung
 Durch das Drücken von `Strg+C` im geöffneten Konsolenfenster wird Datenbank gestoppt und der GraphQL Server beendet.
