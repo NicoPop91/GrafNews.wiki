@@ -1,0 +1,32 @@
+# HowTo: Datenbank und GraphQLServer starten
+## Vorraussetzungen
+### Docker
+Um unsere Anwendung unabhängiger von der jeweiligen zugrunde liegenden Hard- und Software lauffähig zu halten, haben wir uns für Docker als Virtualisierungstechnologie auf Anwendungsebene entschieden. Des Weiteren ist dadurch ein einfaches Setup möglich.
+
+## Starten der Anwendung
+Wenn das Githubverzeichnis local vorliegt und Docker auf dem Zielsystem installiert ist, öffnen Sie ein Commandlinefenster im entsprechenden Ordner. Mit folgendem Befehl downloaden sie alle notwendigen Dockerimages und bauen den Container für die Anwendung.
+
+`docker-compose build`
+
+Führen sie danach folgenden Befehl aus, um die Datenbank und den GraphQL Server zu starten
+
+`docker-compose up`
+
+Nun sollte die Datenbank und der GraphQL Server starten.
+Der GraphQL Server ist nun unter der folgender Adresse erreichbar:
+> localhost:4000/graphql
+
+Die Datenbank ist über ein Tool (MongoClient bzw. NoSqlClient) erreichbar.
+Die grafische Oberfläche, bereitgestellt durch den NoSqlClient, ist unter der Url
+> localhost:3000
+zu finden.
+
+Angekommen auf der grafischen Oberfläche kann man die Url der Datenbank
+> mongodb://db:27017/MyDatabase
+eingeben und den Datenbestand an Artikeln verwalten.
+
+
+## Sonstiges
+Neue Artikel werden aktuell im Abstand von 13 Minuten geladen.
+
+
