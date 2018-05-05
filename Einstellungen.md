@@ -1,6 +1,7 @@
 Die Sektion Einstellungen, besteht zwei Tabs Subscriptions und Information. Da die eigentlichen Einstellungen zur Personalisierung nur die Subscritions umfassen werden auch nur diese an dieser Stelle behandelt. Für die [Developer Information](https://github.com/NicoPop91/GrafNews/wiki/Developer-Information) wurde ein eigener Artikel verfasst.
 
-Die Subscriptions bestehen aus drei Dropdownmenüs bzw. Scrollrädern mit deren Hilfe jene Themen eingestellt werden können, für die sich der Nutzer interessiert. Zum einen kann über die Kategorie festgelegt werden für welche Themen sich interessiert wird. Zur Auswahl stehen:
+Die Subscriptions bestehen aus drei Dropdownmenüs bzw. Scrollrädern mit deren Hilfe jene Themen eingestellt werden können, für die sich der Nutzer interessiert. Zum einen kann über die Kategorie festgelegt werden für welche Themen sich interessiert wird. 
+Folgende Kategorien stehen zur Auswahl:
 * General
 * Business
 * Entertainment
@@ -8,11 +9,13 @@ Die Subscriptions bestehen aus drei Dropdownmenüs bzw. Scrollrädern mit deren 
 * Science
 * Sports
 * Technology
+
 Des weiteren kann das Land festgelegt werden, aus welchem die News stammen sollen. Es werden drei Länder angeboten:
 * All
 * Germany
 * United Kingdom
 * United States
+
 Zuletzt besteht noch die Möglichkeit die Sprache festzulegen in welcher die Artikel verfasst sein sollen. Unterstützte Sprachen sind:
 * All
 * German
