@@ -1,2 +1,3 @@
 In der About Sektion der App finden sich lediglich die Namen der Entwickler und ihre Rollen während des Projekts. Darüberhinaus, sind für jeden Entwickler jeweils zwei Social Media Icons implementiert die zu von der Person gewählten Internetauftritten führt.
+
 ![About Sektion](https://p0xo5q.by.files.1drv.com/y4mHsrTe4wBXU4vW5_iwEvCWihWmhL1cPYwOd0FD_wTO2ijxp91rPJvorwRn8Z88WBM5YyzMNEzV4QtbjPQckLR0aPycBU0QZPmKxrUELSX4u4Ef60nPOLo8ciMxMuVrYyLIJBU__QiMSKTXF6uUXBOTuv0001RirT16rUHFKhcAJQ81_QpMHP0I0KvKMN5YXkhqI5oqeP7st8n50g1W0anfw?width=371&height=660&cropmode=none)
