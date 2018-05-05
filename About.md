@@ -1,1 +1,1 @@
-tbc
+In der About Sektion der App finden sich lediglich die Namen der Entwickler und ihre Rollen während des Projekts.
