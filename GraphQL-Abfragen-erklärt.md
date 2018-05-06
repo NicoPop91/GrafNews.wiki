@@ -9,9 +9,13 @@ Diese Unterscheidung ist notwendig, um in der Praxis Verwechselungen zu vermeide
 
 `{
   articles(date: "2018-05-04T18:49:00.000Z", category: "general", language: "de", country: "de") {
+
     id
+
     author
+
     title
+
     description
     url
     urlToImage
