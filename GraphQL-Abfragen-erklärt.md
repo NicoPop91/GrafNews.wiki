@@ -55,8 +55,6 @@ Hinweis: die Angaben zu Latitude und Longitude sind mit einem Punkt anstatt eine
 ### Praxisbeispiel in unserem Anwendungsfall
 ![Beispiel einer Mutation](https://wyrhfq.by.files.1drv.com/y4mv3RO-G6yPIHYrzWlV2ljQ9c6aH3I42xlpYVNnL7w3xhjReVMNP5BWdeN7LVoR2d_Ph1JTO6lKiFzx9vvG5P7uomju7g30lwFWoVHDQy7JQmV4sPM3rk6f-ChAGmEz3GnbvAmyPoNwCT84GEZ2JTXx6AEJd_pjQuW3Es9DEQJYWjK4y3qrUGpXPS8VS8cac2X34Srn3RlRcfzpb2SpPZxpw?width=3200&height=1538&cropmode=none)
 
-In Rahmen unserer Anwendung verwenden wir Mutationen um neue Artikel hinzufügen. Der Aufbau einer Mutation unterscheidet sich nur im Schlüsselwort mutation, das den Operationstyp angibt. Neben Queries und Mutations gibt es in GraphQL zusätzlich noch sogenannte Subscriptions.
-
 `mutation{
   addArticle(
     author:"Peter Lustig"
@@ -89,6 +87,12 @@ In Rahmen unserer Anwendung verwenden wir Mutationen um neue Artikel hinzufügen
     }
   }
 }`
+
+
+In Rahmen unserer Anwendung verwenden wir Mutationen um neue Artikel hinzufügen.
+
+#### Aufbau einer Mutation
+Der Aufbau einer Mutation unterscheidet sich nur im Schlüsselwort `mutation`, das den Operationstyp angibt. Neben Queries und Mutations gibt es in GraphQL zusätzlich noch sogenannte Subscriptions.
 
 Sidenote: Im der Mutation, die ebenfalls im Screenshot hat sich leider ein kleiner Fehler eingeschlichen. Das Attribut publishedByUser sollte nicht auf false sondern auf true stehen, damit der erstellte Artikel nicht im 'normalen' Newsfeed auftaucht sondern im separaten Fakenewsbereich. 
 
