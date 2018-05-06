@@ -94,7 +94,7 @@ In Rahmen unserer Anwendung verwenden wir Mutationen um neue Artikel hinzufügen
 #### Aufbau einer Mutation
 Der Aufbau einer Mutation unterscheidet sich nur im Schlüsselwort `mutation`, das den Operationstyp angibt. Neben Queries und Mutations gibt es in GraphQL zusätzlich noch sogenannte Subscriptions.
 
-Sidenote: Im der Mutation, die ebenfalls im Screenshot hat sich leider ein kleiner Fehler eingeschlichen. Das Attribut publishedByUser sollte nicht auf false sondern auf true stehen, damit der erstellte Artikel nicht im 'normalen' Newsfeed auftaucht sondern im separaten Fakenewsbereich. 
+Sidenote: Im der Mutation, die ebenfalls im Screenshot zu sehen ist, hat sich leider ein kleiner Fehler eingeschlichen. Das Attribut publishedByUser sollte nicht auf false sondern auf true stehen, damit der erstellte Artikel nicht im 'normalen' Newsfeed auftaucht sondern im separaten Fakenewsbereich. 
 
 ## Quellen
 [Queries & Mutations](http://graphql.org/learn/queries/)
