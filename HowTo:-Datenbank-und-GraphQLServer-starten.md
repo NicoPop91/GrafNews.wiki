@@ -14,7 +14,7 @@ Führen sie danach folgenden Befehl aus, um die Datenbank und den GraphQL Server
 
 So sollte es dann etwa aussehen: [Dockerlog](https://onedrive.live.com/embed?cid=B401CEF594579341&resid=B401CEF594579341%21111339&authkey=ABpFBjvMdICbyVM)
 
-Nun sollte die Datenbank und der GraphQL Server starten.
+Nun sollten die Datenbank und der GraphQL Server gestartet sein.
 Der GraphQL Server ist nun unter der folgender Adresse erreichbar:
 > localhost:4000/graphql
 
