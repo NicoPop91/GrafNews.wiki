@@ -4,10 +4,7 @@
 Um unsere Anwendung unabhängiger von der jeweiligen zugrunde liegenden Hard- und Software lauffähig zu halten, haben wir uns für Docker als Virtualisierungstechnologie auf Anwendungsebene entschieden. Des Weiteren ist dadurch ein einfaches Setup möglich.
 
 #### Hinweis zu docker-compose auf dem Raspberry Pie
-Wie sich im Laufe unseres Projektes herausgestellt hat, enthält die von uns genutzte Dockerversion für einen Raspberry 3 Model B standardmäßig keine Unterstützung für docker-compose. 
-Ein potenzieller Fix zur Installation des fehlenden Docker Compose ist hier zu finden: [How to get docker-compose (fig) up and running on Raspberry Pi 2](https://gist.github.com/oysteinjakobsen/e59cdd38a688ee8a418a)
-
-oder unter folgendem Link: [Getting docker-compose on Raspberry Pi (ARM) the easy way (updated)](https://www.berthon.eu/2017/getting-docker-compose-on-raspberry-pi-arm-the-easy-way)
+Aktuell ist die Anwendung nicht lauffähig auf ARM Architekturen, da ein benötigtes Dockerimage nur x86 Architekturen unterstützt. 
 
 ## Starten der Anwendung
 Wenn das Githubverzeichnis local vorliegt und Docker auf dem Zielsystem installiert ist, öffnen Sie ein Commandlinefenster im entsprechenden Ordner. Mit folgendem Befehl downloaden sie alle notwendigen Dockerimages und bauen den Container für die Anwendung.
