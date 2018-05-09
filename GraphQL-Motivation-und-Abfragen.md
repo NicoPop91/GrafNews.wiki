@@ -1,9 +1,17 @@
-# GraphQL Abfragen erklärt
+# GraphQL Motivation und Abfragen
 ## Grundlagen
+GraphQL ist eine Abfragesprache für beliebige Schnittstellen, die es dem Anwender erlaubt, seine eigene Typisierung zu erstellen. Dazu baut GraphQL auf eine oder mehrere bestehende Datenbanken und Schnittstellen auf stellt dem Client eine einheitliche und flexible Möglichkeit zur Verfügung, auf diese Daten zuzugreifen.
+GraphQL wurde als mächtigere, flexiblere Alternative zur weit verbreiteten REST-Schnittstelle entwickelt und kommt daher hauptsächlich dort zum Einsatz, wo bisher REST verwendet wurde.
+Durch die Verwendung einer eigenen Typisierung kann der Client mit GraphQL im Gegensatz zu REST eigene Anfragen generieren und diese alle an den selben Endpoint schicken. Daraus ergibt sich sowohl Client- als auch Serverseitig eine Reihe von Vorteilen: Der Client kann insbesondere bei komplexeren Datenstrukturen einfach selbst eine Anfrage zusammenstellen, welche exakt die benötigten Daten liefert ohne Over- oder Underfetching. Außerdem muss der Client dafür keine verschiedenen Endpoints kennen und auch die Struktur der Datenbanken welche hinter dem GraphQL-Endpoint stehen und die Daten ursprünglich bereit stellen, sind für den Client irrelevant. So kann der Frontend-Entwickler wesentlich schneller und effizienter arbeiten und der Koordinationsaufwand zwischen Front- und Backend sinkt.
+Der Backend-Entwickler muss dank GraphQL keine vielzahl Endpoints mehr verwalten und diese immer wieder an die Anforderungen des Frontends anpassen, sofern diese sich ändern. Ein bestehendes Schema kann leicht und schnell erweitert und kann so mit geringem Aufwand aktuell gehalten werden. Bei grundlegenden Änderungen des Backends, wie Einführung einer neuen Datenbank oder Zuführung neuer Daten aus verschiedenen Quellen, bleibt das Schema und somit die gesamte Arbeit des Frontends unangetastet, es müssen lediglich einmalig backendseitig neue Resolverfunktionen für die hinzugekommenen Daten geschrieben werden.
+
+Für das Projekt GrafNews ergaben sich insbesondere bezüglich des Einsatzes im mobilen Bereich, d.h. mit begrenzten Datenmengen und Bandbreite, Vorteile durch die Verwendung von GraphQL. Während Serverseitig stets die Artikel mit sämtlichen zugehörigen Metainformationen gespeichert werden, kann clientseitig je nach View genau die relevante Teilmenge abgefragt werden, welche gerade benötigt wird. So werden Datenverkehr und Ladezeiten minimiert, wobei Änderungen im Laufe des Projekts, wie die Einführung von Geodaten, problemlos und mit wenigen Codezeilen in das Schema eingefügt werden konnten.
+
+## Abfragen (queries)
+Die einfachste Form der Abfrage ohne Modifikation von Daten in GraphQL ist ein Query.
 Ein Query beschreibt die Daten, die man von einem Server anfordert.
 Mit Hilfe von Mutationen verändert man Daten auf der Serverseite.
 Diese Unterscheidung ist notwendig, um in der Praxis Verwechselungen zu vermeiden, damit Daten nicht unbewusst verändert werden.
-## Abfragen (queries)
 ### Praxisbeispiel in unserem Anwendungsfall
 ![Example GraphQL Query](https://9p6iua.by.files.1drv.com/y4m40Lvz98UFnAGzQL7aCkvpd0s3ttfRLq-mhv00G7o_5lmIViC0fFuAfYrFRPdeh8svIrdOdQ1sXIjZ0TyWepWn-efMe8s3k4bL98rzdexGx2WvmRPVBTRBsPWVa-fLp84Q9DzIpPkMiCE3mxS3mkWK295Et6PrUvZ_4HE0SmJFvamBGS8rVgFW1Yuh8KxpMo-r3VESuKURKmaUQderMSP_g?width=3200&height=1538&cropmode=none)
 Das folgende ist ein Beispielquery in GraphQL, der unserem Schema entspricht. Hier werden die ersten 100 Artikel angezeigt, die nach dem `2018-05-04` nach `18:49:00.000` veröffentlicht wurden, der Kategorie `general` zugeordnet sind, die Sprache `de` deutsch besitzen, in Deutschland `de` geschrieben und nicht von einem User verfasst wurden.
