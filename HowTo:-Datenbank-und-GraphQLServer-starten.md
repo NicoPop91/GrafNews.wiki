@@ -3,8 +3,8 @@
 ### Docker
 Um unsere Anwendung unabhängiger von der jeweiligen zugrunde liegenden Hard- und Software lauffähig zu halten, haben wir uns für Docker als Virtualisierungstechnologie auf Anwendungsebene entschieden. Des Weiteren ist dadurch ein einfaches Setup möglich.
 
-#### Hinweis zur Lauffähigkeit auf einem Raspberry Pie
-Aktuell ist die Lauffähigkeit der Anwendungen auf ARM Architekturen nicht zwingend gegeben, da die im Docker Compose File angegebene Dockerimages der MongoDB und des MongoClient lediglich x86 kompatible Binärdateien enthalten. 
+#### Hinweis zur Lauffähigkeit auf einem Raspberry Pi
+Aktuell ist die Lauffähigkeit der Anwendungen auf ARM Architekturen nicht gegeben, da die im Docker Compose File angegebene Dockerimages der MongoDB und des MongoClient lediglich x86 kompatible Binärdateien enthalten. 
 
 ## Starten der Anwendung
 Wenn das Githubverzeichnis local vorliegt und Docker auf dem Zielsystem installiert ist, öffnen Sie ein Commandlinefenster im entsprechenden Ordner. Mit folgendem Befehl downloaden sie alle notwendigen Dockerimages und bauen den Container für die Anwendung.
