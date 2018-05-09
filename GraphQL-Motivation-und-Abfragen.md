@@ -64,7 +64,7 @@ Hinweis: die Angaben zu Latitude und Longitude sind mit einem Punkt anstatt eine
 * `publishedByUser` Ein Boolean Wert, der die Unterscheidung zwischen von Nutzern der App erstellten Artikeln und 'echten' Artikeln der NewsAPI ermöglicht.
 * `location` Der Veröffentlichungsort. Dieses Attribut ist nur bei Artikelobjekten vorhanden, die von Usern der App erstellt wurden
 
-## Mutationen (mutations)
+## Mutationen (Mutations)
 ### Praxisbeispiel in unserem Anwendungsfall
 ![Beispiel einer Mutation](https://wyrhfq.by.files.1drv.com/y4mv3RO-G6yPIHYrzWlV2ljQ9c6aH3I42xlpYVNnL7w3xhjReVMNP5BWdeN7LVoR2d_Ph1JTO6lKiFzx9vvG5P7uomju7g30lwFWoVHDQy7JQmV4sPM3rk6f-ChAGmEz3GnbvAmyPoNwCT84GEZ2JTXx6AEJd_pjQuW3Es9DEQJYWjK4y3qrUGpXPS8VS8cac2X34Srn3RlRcfzpb2SpPZxpw?width=3200&height=1538&cropmode=none)
 
