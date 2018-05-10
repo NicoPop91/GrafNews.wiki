@@ -22,3 +22,5 @@ Zuletzt besteht noch die Möglichkeit die Sprache festzulegen in welcher die Art
 * English
 
 ![Subscriptions](https://xvxqoa.by.files.1drv.com/y4mrYj4_ZpTYI3WvRZAhpHB0lpOEnRpzU-qepnRx8BXTg3U3OzsIl2nzMMCArZ4HysrOUqb59UZBEZE9ObJeOzDHENGHpqij0o_xhVHCKcnUPiLDaiTk4lcrw640jHPB7UnloO8uxtT6KDDq1BMdttjxpDdO9fAOwczZkWE06oAua9I0QVHoJZMo9XI6_gyZKlEtb5kdudolUCVK5uJ-gcrXA?width=371&height=660&cropmode=none)
+
+Über react-native-storage werden die getätigten Einstellungen bei einer Veränderung auf dem Gerät persistent gespeichert. 
